@@ -6,11 +6,11 @@ import { FaGithub } from 'react-icons/fa';
 const Projects = () => {
   const projects = [
     {
-      title: "CPI Inflation Prediction",
-      desc: "Web application using LSTM models to predict consumer price index trends based on historical financial metrics.",
-      tech: ["Python", "TensorFlow", "React", "Flask"],
+      title: "CaseFlow – Smart Complaint Management System",
+      desc: "Web-based system to streamline registering, tracking, and resolving complaints with user and admin dashboards.",
+      tech: ["JavaScript", "Python", "Flask", "SQLite"],
       icon: <TrendingUp className="text-primary" />,
-      github: "#",
+      github: "https://github.com/shajan22/caseflow-complaint-management-system.git",
       demo: "#",
       image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=800"
     },

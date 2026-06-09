@@ -14,7 +14,7 @@ const About = () => {
     {
       year: "2026",
       title: "B.Tech Information Technology",
-      org: "Rajalakshmi Engineering College",
+      org: "St.Xavier's Catholic College Of Engineering,Chunkankadai",
       icon: <GraduationCap className="text-secondary" />,
       desc: "Completed my undergraduation. Passed out in 2026."
     },

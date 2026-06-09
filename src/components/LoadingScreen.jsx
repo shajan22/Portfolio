@@ -30,7 +30,7 @@ const LoadingScreen = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5 }}
         >
-          <span className="text-xl font-bold text-primary font-outfit">J</span>
+          <span className="text-xl font-bold text-primary font-outfit">S</span>
         </motion.div>
       </div>
       <motion.div
